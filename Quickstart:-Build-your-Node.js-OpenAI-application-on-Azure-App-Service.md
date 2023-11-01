@@ -39,7 +39,8 @@ Clone this repository and navigate into the project directory.
 * Run the app
 `npm run dev`
 
-# 3. Create and deploy to Azure App Service
+
+#3. Create and deploy to Azure App Service
 1. Please create an Node.js Azure App Service on Linux. For more details, please refer to [Quickstart: Create a Node.js web app - Azure App Service | Microsoft Learn](https://learn.microsoft.com/en-us/azure/app-service/quickstart-nodejs?tabs=linux&pivots=development-environment-azure-portal#create-azure-resources)
 2. Please navigate to the deployment center and deploy the application by using local git. You can also use other deployment menthods, for more details, please refer to [NextJS Deployment on App Service Linux - (azureossd.github.io)](https://azureossd.github.io/2022/10/18/NextJS-deployment-on-App-Service-Linux/index.html)
 
@@ -47,7 +48,7 @@ Clone this repository and navigate into the project directory.
 
 Copy the remote git repository from Azure Portal, and in local terminal run the following commands in order:
 
-` git add .`
+`git add .`
 
  `git commit -m "Initial Commit"`
 

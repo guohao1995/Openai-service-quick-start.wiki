@@ -9,17 +9,22 @@ Azure OpenAI Service provides REST API access to OpenAI's powerful language mode
  and Access granted to the Azure OpenAI service in the desired Azure subscription. (You can apply access at [https://aka.ms/oai/access](https://aka.ms/oai/access?azure-portal=true)). For more details, please refer to [here](https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/create-resource?pivots=web-portal).
 1. Create an Azure OpenAI resource in Azure Portal
 2. Deploy a model to Azure OpenAI service. 
-* Please navigate to the Model deployments-> Manage Deployments
-<img width="649" alt="image" src="https://github.com/guohao1995/Openai-service-quick-start/assets/49539832/7376f5bd-213a-44a7-a8ed-51483724abde">
+* Please navigate to the Model deployments-> Manage Deployments <img width="649" alt="image" src="https://github.com/guohao1995/Openai-service-quick-start/assets/49539832/7376f5bd-213a-44a7-a8ed-51483724abde">
 
-* Please create new deployment selecting a model and configurate with name and advance options.
-<img width="936" alt="image" src="https://github.com/guohao1995/Openai-service-quick-start/assets/49539832/7ae084c6-c0e1-47ac-a6f9-17e9761a557a">
+* Please create new deployment selecting a model and configurate with name and advance options. <img width="936" alt="image" src="https://github.com/guohao1995/Openai-service-quick-start/assets/49539832/7ae084c6-c0e1-47ac-a6f9-17e9761a557a">
 
 3. Check and copy Keys and Endpoint in Azure Portal. 
-<img width="539" alt="image" src="https://github.com/guohao1995/Openai-service-quick-start/assets/49539832/85a94be7-f732-4c2c-8df1-2858c6158c52">
 
 # 2. Develop and Test in local environment
-## If you are using OpenAI API
+## Please configurate the Keys and Endpoint.
+Please configurate the Keys and Endpoint (or your API Key) in .env file
+
+If you are using Azure OpenAI service:
+`ENDPOINT="https://<Your_Azure_OpenAI_Endpoint>.azure.com/"`
+`AZURE_API_KEY="<Your_Azure_OpenAI_API_Key"`
+
+If you are using OpenAI API:
+`OPENAI_API_KEY=<Your_Openai_API_Key>`
 
 # 3. Create and deploy to Azure App Service
 

@@ -5,10 +5,11 @@
 2. Navigate to the [API key page](https://platform.openai.com/account/api-keys) and "Create new secret key"
 3. Please configurate your Key in .env file.
 
-## If you are using Azure OpenAI API service 
+## If you are using Azure OpenAI service 
 Azure OpenAI Service provides REST API access to OpenAI's powerful language models. Please make sure you already have an Azure subscription ([Create one for free](https://azure.microsoft.com/free/cognitive-services?azure-portal=true))
- and Access granted to the Azure OpenAI service in the desired Azure subscription. (You can apply access at [https://aka.ms/oai/access](https://aka.ms/oai/access?azure-portal=true)).
-1. Create an [OpenAI account](https://platform.openai.com/signup) or [sign in](https://platform.openai.com/login).
+ and Access granted to the Azure OpenAI service in the desired Azure subscription. (You can apply access at [https://aka.ms/oai/access](https://aka.ms/oai/access?azure-portal=true)). For more details, please refer to [here](https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/create-resource?pivots=web-portal).
+1. Create an Azure OpenAI resource in Azure Portal
+2. Deploy a model to Azure OpenAI service
 2. Navigate to the [API key page](https://platform.openai.com/account/api-keys) and "Create new secret key"
 3. Please configurate your Key in .env file.
 

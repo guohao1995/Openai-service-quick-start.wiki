@@ -1,4 +1,4 @@
-# 1. Prepare your OpenAI service
+# 1. Get ready of your OpenAI service
 
 ## If you are using OpenAI API
 1. Create an [OpenAI account](https://platform.openai.com/signup) or [sign in](https://platform.openai.com/login).
@@ -17,3 +17,5 @@ Azure OpenAI Service provides REST API access to OpenAI's powerful language mode
 
 
 # 2. Develop and Test in local environment
+
+# 3. Develop and Test in local environment

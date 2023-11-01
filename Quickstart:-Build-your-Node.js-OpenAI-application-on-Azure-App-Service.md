@@ -57,3 +57,5 @@ Copy the remote git repository from Azure Portal, and in local terminal run the 
 `git push azure master`
 
 
+<img width="674" alt="image" src="https://github.com/guohao1995/Openai-service-quick-start/assets/49539832/fa3fdea6-3ccc-40e1-a935-01a7ed9f5d69">
+

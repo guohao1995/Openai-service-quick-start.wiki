@@ -22,6 +22,7 @@ Please configurate the Keys and Endpoint (or your API Key) in .env file
 If you are using Azure OpenAI service:
 
 `ENDPOINT="https://<Your_Azure_OpenAI_Endpoint>.azure.com/"`
+
 `AZURE_API_KEY="<Your_Azure_OpenAI_API_Key"`
 
 If you are using OpenAI API:

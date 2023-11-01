@@ -1,6 +1,6 @@
-# Quickstart: Build your Node.js OpenAI application on Azure App Service
+# 1. Prepare your OpenAI service
 
-## If you are using OpenAI API service 
+## If you are using OpenAI API
 1. Create an [OpenAI account](https://platform.openai.com/signup) or [sign in](https://platform.openai.com/login).
 2. Navigate to the [API key page](https://platform.openai.com/account/api-keys) and "Create new secret key"
 3. Please configurate your Key in .env file.
@@ -16,4 +16,4 @@ Azure OpenAI Service provides REST API access to OpenAI's powerful language mode
 3. Please configurate your Key in .env file.
 
 
-## Develop and Test in local environment
+# 2. Develop and Test in local environment

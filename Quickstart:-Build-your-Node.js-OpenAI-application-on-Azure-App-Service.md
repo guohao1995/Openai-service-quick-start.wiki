@@ -15,4 +15,4 @@ Azure OpenAI Service provides REST API access to OpenAI's powerful language mode
 3. Please configurate your Key in .env file.
 
 
-## Run with Node in local environment
+## Test in local environment

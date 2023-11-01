@@ -16,7 +16,7 @@ Azure OpenAI Service provides REST API access to OpenAI's powerful language mode
 3. Check and copy Keys and Endpoint in Azure Portal. 
 
 # 2. Develop and Test in local environment
-## Please configurate the Keys and Endpoint.
+## Configurate the Keys and Endpoint.
 Please configurate the Keys and Endpoint (or your API Key) in .env file
 
 If you are using Azure OpenAI service:
@@ -29,12 +29,14 @@ If you are using OpenAI API:
 
 `OPENAI_API_KEY=<Your_Openai_API_Key>`
 
-Install the requirements
+## Test application locally.
 
+Clone this repository and navigate into the project directory.
+
+* Install the requirements
 `npm install`
 
-Run the app
-
+* Run the app
 `npm run dev`
 
 # 3. Create and deploy to Azure App Service

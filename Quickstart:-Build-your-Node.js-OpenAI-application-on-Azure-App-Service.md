@@ -2,20 +2,27 @@
 
 ## If you are using OpenAI API
 1. Create an [OpenAI account](https://platform.openai.com/signup) or [sign in](https://platform.openai.com/login).
-2. Navigate to the [API key page](https://platform.openai.com/account/api-keys) and "Create new secret key"
-3. Please configurate your Key in .env file.
+2. Navigate to the [API key page](https://platform.openai.com/account/api-keys) and "Create new secret key". (Do not share your API key with others, or expose it in the browser or other client-side code)
 
 ## If you are using Azure OpenAI service 
 Azure OpenAI Service provides REST API access to OpenAI's powerful language models. Please make sure you already have an Azure subscription ([Create one for free](https://azure.microsoft.com/free/cognitive-services?azure-portal=true))
  and Access granted to the Azure OpenAI service in the desired Azure subscription. (You can apply access at [https://aka.ms/oai/access](https://aka.ms/oai/access?azure-portal=true)). For more details, please refer to [here](https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/create-resource?pivots=web-portal).
 1. Create an Azure OpenAI resource in Azure Portal
-2. Deploy a model to Azure OpenAI service
-2. Navigate to the [API key page](https://platform.openai.com/account/api-keys) and "Create new secret key"
-3. Please configurate your Key in .env file.
+2. Deploy a model to Azure OpenAI service. 
+* Please navigate to the Model deployments-> Manage Deployments
+<img width="649" alt="image" src="https://github.com/guohao1995/Openai-service-quick-start/assets/49539832/7376f5bd-213a-44a7-a8ed-51483724abde">
 
-3. Please configurate your Key in .env file.
+* Please create new deployment selecting a model and configurate with name and advance options.
+<img width="936" alt="image" src="https://github.com/guohao1995/Openai-service-quick-start/assets/49539832/7ae084c6-c0e1-47ac-a6f9-17e9761a557a">
 
+3. Check and copy Keys and Endpoint in Azure Portal. 
+<img width="539" alt="image" src="https://github.com/guohao1995/Openai-service-quick-start/assets/49539832/85a94be7-f732-4c2c-8df1-2858c6158c52">
 
 # 2. Develop and Test in local environment
+## If you are using OpenAI API
 
-# 3. Develop and Test in local environment
+# 3. Create and deploy to Azure App Service
+
+# 4. Configuration
+
+
